@@ -1,0 +1,26 @@
+# Environment
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# Logs
+logs/*.log
+
+# Temporary files
+*.tmp
+
+# Logs
+logs
+*.log
+
+# Test files
+test_*.py

@@ -1,0 +1,40 @@
+
+.upload-container {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  max-width: 600px;
+}
+
+.upload-container button {
+  padding: 8px 14px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.selected-files {
+  margin-top: 20px;
+}
+
+.selected-files ul {
+  padding-left: 20px;
+}
+
+.selected-files li {
+  margin-bottom: 12px;
+}
+
+.upload-success {
+  color: green;
+  margin-top: 15px;
+}
+
+.upload-error {
+  color: red;
+  margin-top: 15px;
+}
+
+.upload-container button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
